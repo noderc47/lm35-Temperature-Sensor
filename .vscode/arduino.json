@@ -1,0 +1,5 @@
+{
+    "sketch": "lm35_Temp_Sensor.ino",
+    "output": "build",
+    "board": "arduino:avr:uno"
+}
